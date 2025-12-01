@@ -1,0 +1,8 @@
+[package]
+name = "compressor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zstd = "0.12"
+indicatif = "0.17"
